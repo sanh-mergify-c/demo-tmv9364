@@ -1,0 +1,4 @@
+commands_restrictions:
+  queue:
+    conditions:
+      - sender = @release-managers-9364
